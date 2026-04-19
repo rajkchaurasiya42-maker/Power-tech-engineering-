@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Power Tech Engineering</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body { margin:0; font-family:'Poppins',sans-serif; background:#f5f7fa; }/* NAVBAR */ .navbar { position:fixed; top:0; width:100%; background:#111; display:flex; justify-content:space-between; align-items:center; padding:10px 20px; z-index:1000; } .navbar .logo { display:flex; align-items:center; gap:10px; color:white; font-weight:600; } .navbar img { width:40px; height:40px; border-radius:50%; } .navbar a { color:white; margin:0 10px; text-decoration:none; font-size:14px; }
+
+header { background: url('your-image.jpg') no-repeat center/cover; color:white; margin-top:60px; } .overlay { background: rgba(0,0,0,0.65); padding:100px 20px; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; text-align:left; } header h1 { font-size:45px; margin:0; text-align:left; } header p { font-size:18px; text-align:left; } .highlight { background:#ff9800; display:inline-block; padding:10px 20px; border-radius:20px; font-weight:600; margin-top:10px; } .btn { display:inline-flex; align-items:center; gap:8px; margin:10px; padding:12px 20px; border-radius:30px; text-decoration:none; color:white; font-weight:500; } .call { background:#007bff; } .whatsapp-btn { background:#25D366; } section { padding:50px 20px; text-align:center; } .services { display:flex; flex-wrap:wrap; justify-content:center; } .service-box { width:260px; margin:15px; border-radius:15px; overflow:hidden; background:white; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s; } .service-box:hover { transform:translateY(-8px); } .service-box img { width:100%; height:160px; object-fit:cover; } .service-box h3 { margin:10px 0; } .service-box p { padding:0 10px 15px; font-size:14px; } .features { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; } .feature { background: linear-gradient(135deg, #4facfe, #00f2fe); color:white; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.2); width:220px; font-weight:500; transition:0.3s; } .feature:hover { transform:scale(1.05); } .reviews { max-width:800px; margin:auto; } .review { background:white; margin:10px; padding:15px; border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.1); } form input, form textarea { width:85%; padding:12px; margin:10px; border-radius:8px; border:1px solid #ccc; } form button { padding:12px 25px; border:none; background:#007bff; color:white; border-radius:25px; } footer { background:#111; color:white; padding:20px; text-align:center; } .floating { position:fixed; bottom:20px; right:20px; display:flex; flex-direction:column; gap:10px; } .floating a img { width:50px; } </style>
+
+</head>
+<body><!-- NAVBAR --><div class="navbar">
+  <div class="logo">
+    <img src="logo.png">
+    <span>Power Tech Engineering</span>
+  </div>
+  <div>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div><header>
+  <div class="overlay">
+    <h1>Power Tech Engineering</h1>
+    <p>Fast, Reliable & Affordable AC Service at Your Doorstep</p>
+    <div class="highlight">30 Minutes Technician Visit After Booking 🚀</div>
+    <br>
+    <a href="tel:8424810341" class="btn call">
+      <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png" width="20"> Call Now
+    </a>
+    <a href="https://wa.me/918424810341" class="btn whatsapp-btn">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" width="20"> WhatsApp
+    </a>
+  </div>
+</header><section>
+  <h2>Why Choose Us</h2>
+  <div class="features">
+    <div class="feature">✔ Experienced Technicians</div>
+    <div class="feature">✔ Same Day Service</div>
+    <div class="feature">✔ Genuine Parts</div>
+    <div class="feature">✔ Affordable Pricing</div>
+  </div>
+</section><section id="services">
+  <h2>Our Services</h2>
+  <div class="services"><div class="service-box">
+  <img src="ac-repair.jpg">
+  <h3>AC Repair</h3>
+  <p>Fast and reliable repair for cooling issues, noise problems and all AC faults.</p>
+</div>
+
+<div class="service-box">
+  <img src="gas-charging.jpg">
+  <h3>Gas Charging</h3>
+  <p>Complete gas refilling service to improve cooling performance.</p>
+</div>
+
+<div class="service-box">
+  <img src="ac-installation.jpg">
+  <h3>AC Installation</h3>
+  <p>Safe and professional AC installation and shifting service.</p>
+</div>
+
+<div class="service-box">
+  <img src="maintenance.jpg">
+  <h3>Maintenance</h3>
+  <p>Regular servicing to keep your AC clean and long-lasting.</p>
+</div>
+
+<div class="service-box">
+  <img src="pcb-repair.jpg">
+  <h3>PCB Repair</h3>
+  <p>Expert repair for AC PCB and circuit issues.</p>
+</div>
+
+  </div>
+</section><section>
+  <h2>Customer Reviews</h2>
+  <div class="reviews">
+    <div class="review">⭐⭐⭐⭐⭐ Fast service, technician arrived within 30 minutes.</div>
+    <div class="review">⭐⭐⭐⭐⭐ AC cooling issue fixed perfectly.</div>
+    <div class="review">⭐⭐⭐⭐⭐ Very professional and affordable service.</div>
+  </div>
+</section><section>
+  <h2>Service Area</h2>
+  <p>Mumbai | Thane | Navi Mumbai</p>
+  <p>Open: 9 AM – 9 PM (All Days)</p>
+</section><section id="contact">
+  <h2>Book Service</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required><br>
+    <input type="text" placeholder="Mobile Number" required><br>
+    <textarea placeholder="Your Problem"></textarea><br>
+    <button type="submit">Submit</button>
+  </form>
+</section><footer>
+  <p>📞 8424810341 | 💬 WhatsApp: 8424810341</p>
+  <p>© 2026 Power Tech Engineering</p>
+</footer><div class="floating">
+  <a href="tel:8424810341">
+    <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png">
+  </a>
+  <a href="https://wa.me/918424810341">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+  </a>
+</div></body>
+</html>
